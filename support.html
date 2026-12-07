@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bandloft Support</title>
+  <meta name="description" content="Support for Bandloft (Beste Atölyesi): contact, purchases, subscriptions and backups.">
+  <link rel="icon" href="icon.png">
+  <style>
+    :root { color-scheme: light; --bg: #f5f5f7; --card: #ffffff; --ink: #1d1d1f; --muted: #6e6e73; --line: #e3e3e8; --accent: #0071e3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px max(20px, env(safe-area-inset-right)) 64px max(20px, env(safe-area-inset-left)); display: grid; gap: 20px; }
+    .top { display: flex; align-items: center; gap: 12px; }
+    .top img { width: 44px; height: 44px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0, 0, 0, .08); background: #fff; }
+    .top a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .lang { margin-left: auto; display: flex; gap: 6px; }
+    .lang a { font-size: 14px; font-weight: 500; padding: 6px 12px; border-radius: 999px; background: #e8e8ed; }
+    h1 { margin: 8px 0 0; font-size: 34px; line-height: 1.15; letter-spacing: -.02em; }
+    .contact { background: var(--card); border-radius: 18px; padding: 22px 26px; display: grid; gap: 6px; }
+    .contact .label { color: var(--muted); font-size: 14px; }
+    .contact .mail { font-size: 22px; font-weight: 600; letter-spacing: -.01em; overflow-wrap: anywhere; }
+    .card { background: var(--card); border-radius: 18px; padding: 8px 28px; }
+    .card h2 { margin: 18px 0 4px; font-size: 24px; letter-spacing: -.01em; }
+    .qa { padding: 16px 0; border-top: 1px solid var(--line); }
+    .card h2 + .qa { border-top: 0; }
+    .qa h3 { margin: 0 0 4px; font-size: 17px; }
+    .qa p { margin: 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } .card { padding: 4px 20px; } .contact { padding: 20px; } .card h2 { font-size: 21px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <img src="icon.png" alt="" width="44" height="44">
+      <a href="index.html">Bandloft</a>
+      <nav class="lang" aria-label="Language"><a href="#en">English</a><a href="#tr">Türkçe</a></nav>
+    </div>
+    <h1>Support · Destek</h1>
+
+    <section class="contact">
+      <span class="label">Email us · Bize yaz</span>
+      <a class="mail" href="mailto:tutatu506@gmail.com">tutatu506@gmail.com</a>
+      <span class="muted">Questions, bug reports and ideas are welcome. Please tell us your device (iPhone or iPad) and iOS version. · Soru, hata ve öneri için yazabilirsin; cihazını (iPhone ya da iPad) ve iOS sürümünü de yaz.</span>
+    </section>
+
+    <section class="card" id="en" lang="en">
+      <h2>Frequently asked questions</h2>
+      <div class="qa">
+        <h3>How do I restore my purchase on a new device?</h3>
+        <p>Sign in with the same Apple Account, open <em>Bandloft Pro</em> (on the home screen or in the menu) and tap <em>Restore Purchases</em>.</p>
+      </div>
+      <div class="qa">
+        <h3>How do I cancel my subscription?</h3>
+        <p>Open the iPhone or iPad <em>Settings</em> app, tap your name, then <em>Subscriptions</em>, and choose Bandloft. You can also tap <em>Manage Subscription</em> in <em>Bandloft Pro</em>. Cancel at least 24 hours before the current period ends to avoid renewal.</p>
+      </div>
+      <div class="qa">
+        <h3>How do I ask for a refund?</h3>
+        <p>Refunds are handled by Apple. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, sign in, and choose the purchase.</p>
+      </div>
+      <div class="qa">
+        <h3>How do I keep my songs safe?</h3>
+        <p>Songs are stored only on your device. Use <em>File › Download project backup</em> to save a copy to Files, iCloud Drive or another place you choose. Deleting the app deletes the songs inside it.</p>
+      </div>
+      <div class="qa">
+        <h3>Recording or Find the key does not hear me.</h3>
+        <p>Allow microphone access in <em>Settings › Bandloft › Microphone</em>, then try again. If you use Bluetooth headphones, try the built-in microphone.</p>
+      </div>
+    </section>
+
+    <section class="card" id="tr" lang="tr">
+      <h2>Sık sorulan sorular</h2>
+      <div class="qa">
+        <h3>Satın aldığım Pro’yu yeni cihaza nasıl geri yüklerim?</h3>
+        <p>Aynı Apple Hesabı ile giriş yap, <em>Bandloft Pro</em>’yu aç (ana ekranda ya da menüde) ve <em>Satın Alımları Geri Yükle</em>’ye dokun.</p>
+      </div>
+      <div class="qa">
+        <h3>Aboneliğimi nasıl iptal ederim?</h3>
+        <p>iPhone ya da iPad’de <em>Ayarlar</em>’ı aç, adına dokun, sonra <em>Abonelikler</em>’den Beste Atölyesi’ni seç. <em>Bandloft Pro</em> içindeki <em>Aboneliği Yönet</em> de aynı yere götürür. Yenilenmemesi için dönem bitmeden en az 24 saat önce iptal et.</p>
+      </div>
+      <div class="qa">
+        <h3>Para iadesi nasıl istenir?</h3>
+        <p>İadeleri Apple yapar. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresine gir, Apple Hesabınla giriş yap ve satın almayı seç.</p>
+      </div>
+      <div class="qa">
+        <h3>Bestelerimi nasıl güvende tutarım?</h3>
+        <p>Besteler yalnız cihazında saklanır. <em>Dosya › Proje yedeği indir</em> ile bir kopyasını Dosyalar’a, iCloud Drive’a ya da seçtiğin başka bir yere kaydet. Uygulamayı silmek içindeki besteleri de siler.</p>
+      </div>
+      <div class="qa">
+        <h3>Kayıt ya da Ton bul sesimi duymuyor.</h3>
+        <p><em>Ayarlar › Beste Atölyesi › Mikrofon</em>’dan mikrofon iznini aç ve yeniden dene. Bluetooth kulaklık kullanıyorsan cihazın kendi mikrofonunu dene.</p>
+      </div>
+    </section>
+
+    <footer><a href="index.html">Bandloft</a> · <a href="privacy.html">Privacy / Gizlilik</a> · © 2026 Bandloft</footer>
+  </div>
+</body>
+</html>

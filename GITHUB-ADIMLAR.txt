@@ -1,0 +1,55 @@
+VERSEPAD WEB SİTESİ — GITHUB'A KOYMA (10 dakika, ücretsiz)
+==========================================================
+
+Bu klasörde 4 dosya var. GitHub'a yalnız bunları yükleyeceksin:
+  index.html     (ana sayfa)
+  privacy.html   (gizlilik politikası; Apple bunu istiyor)
+  support.html   (destek sayfası; Apple bunu da istiyor)
+  icon.png       (uygulama simgesi)
+Bu metin dosyasını (GITHUB-ADIMLAR.txt) YÜKLEME.
+
+ÖNEMLİ: Bu site deposu herkese açık (Public) olacak. Uygulamanın KODUNU (BesteAtolyesi-iOS klasörü) buraya
+koyma. Kod, Xcode Cloud için ayrı ve GİZLİ (Private) depoda durur (GUNCELLEME-OKU.txt, B bölümü).
+
+
+1) HESAP
+   github.com'a gir. Hesabın yoksa "Sign up" ile aç (e-posta + şifre).
+   Kullanıcı adını iyi seç: site adresinde görünecek.
+   Örnek: kullanıcı adın "ahmet123" ise site adresi https://ahmet123.github.io/versepad/ olur.
+
+2) YENİ DEPO
+   Sağ üstte "+" → "New repository".
+   Repository name: versepad
+   "Public" seçili olsun (ücretsiz sitede Public şart).
+   Başka hiçbir şeye dokunma → yeşil "Create repository".
+
+3) DOSYALARI YÜKLE
+   Açılan sayfada "uploading an existing file" yazan mavi bağlantıya tıkla.
+   Bu klasördeki 4 dosyayı (index.html, privacy.html, support.html, icon.png) sayfaya sürükle.
+   Aşağıda yeşil "Commit changes" düğmesine bas.
+
+4) SİTEYİ AÇ
+   Deponun üstündeki "Settings" sekmesi → soldaki listede "Pages".
+   "Branch" kısmında "None" yazan yeri "main" yap, yanındaki klasör "/ (root)" kalsın → "Save".
+
+5) BEKLE
+   1–2 dakika bekle, sayfayı yenile. Üstte "Your site is live at ..." yazısı çıkar.
+   Şu adresleri telefonda aç, açılıyor mu bak:
+     https://tutatu506-ctrl.github.io/versepad/privacy.html
+     https://tutatu506-ctrl.github.io/versepad/support.html
+
+6) TAMAM (5 Aralık 2026)
+   Site yayında: https://tutatu506-ctrl.github.io/versepad/
+   Uygulamanın içindeki "Gizlilik Politikası" bağlantısı da bu adrese çevrildi (güncelleme 140).
+
+7) APP STORE CONNECT'E YAZACAKLARIN
+   Privacy Policy URL:  https://tutatu506-ctrl.github.io/versepad/privacy.html
+   Support URL:         https://tutatu506-ctrl.github.io/versepad/support.html
+   Marketing URL (isteğe bağlı): https://tutatu506-ctrl.github.io/versepad/
+
+
+Sonradan bir sayfayı değiştirmek istersen: depoda dosyaya tıkla → sağ üstte kalem simgesi →
+değiştir → "Commit changes". Ya da yeni hâlini 3. adımdaki gibi yeniden sürükle (eskisinin üstüne yazar).
+
+Not: Bu sayfalarda e-posta adresin (tutatu506@gmail.com) herkese açık görünür. Apple destek
+adresinin açık olmasını istiyor; ara sıra istenmeyen posta gelebilir, normaldir.

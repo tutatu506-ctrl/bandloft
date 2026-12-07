@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bandloft</title>
+  <meta name="description" content="Bandloft (Beste Atölyesi): compose songs with chords, melody, lyrics and a band on iPhone and iPad. Offline, no ads, no data collection.">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <style>
+    :root { color-scheme: light; --bg: #f5f5f7; --card: #ffffff; --ink: #1d1d1f; --muted: #6e6e73; --line: #e3e3e8; --accent: #0071e3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px max(20px, env(safe-area-inset-right)) 64px max(20px, env(safe-area-inset-left)); display: grid; gap: 20px; }
+    .hero { text-align: center; padding: 16px 0 8px; display: grid; justify-items: center; gap: 10px; }
+    .hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 24px rgba(0, 0, 0, .10); background: #fff; }
+    h1 { margin: 6px 0 0; font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-weight: 700; }
+    .tagline { margin: 0; font-size: 21px; color: var(--muted); }
+    .card { background: var(--card); border-radius: 18px; padding: 24px 26px; }
+    .card h2 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.01em; }
+    .card p { margin: 0 0 10px; }
+    .card p:last-child { margin-bottom: 0; }
+    ul.points { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+    ul.points li { padding-left: 26px; position: relative; }
+    ul.points li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    nav.links { display: grid; background: var(--card); border-radius: 18px; overflow: hidden; }
+    nav.links a { display: flex; justify-content: space-between; align-items: center; padding: 16px 22px; color: var(--ink); text-decoration: none; border-top: 1px solid var(--line); }
+    nav.links a:first-child { border-top: 0; }
+    nav.links a span:last-child { color: var(--muted); font-size: 22px; line-height: 1; }
+    nav.links a:hover { background: #fafafc; }
+    .muted { color: var(--muted); font-size: 14px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; }
+    @media (max-width: 480px) { h1 { font-size: 34px; } .tagline { font-size: 18px; } .card { padding: 20px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img src="icon.png" alt="Bandloft app icon" width="96" height="96">
+      <h1>Bandloft</h1>
+      <p class="tagline">Compose songs with chords</p>
+      <p class="muted">In Turkish: Beste Atölyesi · iPhone &amp; iPad</p>
+    </header>
+
+    <section class="card">
+      <h2>Write a song in minutes</h2>
+      <ul class="points">
+        <li>Write a melody, add chords and lyrics, and hear it with a full band.</li>
+        <li>Record your voice, guitar or piano over your song.</li>
+        <li>Export WAV, MIDI and a printable chord &amp; lyric sheet (PDF).</li>
+        <li>Works fully offline. No ads, no accounts, no data collection.</li>
+      </ul>
+    </section>
+
+    <nav class="links" aria-label="Pages">
+      <a href="privacy.html"><span>Privacy Policy · Gizlilik Politikası</span><span aria-hidden="true">›</span></a>
+      <a href="support.html"><span>Support · Destek</span><span aria-hidden="true">›</span></a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span>Terms of Use (Apple standard EULA)</span><span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer>© 2026 Bandloft · Contact: tutatu506@gmail.com</footer>
+  </div>
+</body>
+</html>
